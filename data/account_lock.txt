@@ -1,0 +1,10 @@
+Account Lock Policy
+
+Accounts are automatically locked after five consecutive failed login attempts.
+
+Resolution:
+1. Wait 15 minutes.
+2. Use the password reset feature.
+3. Contact support if the account remains inaccessible.
+
+Support agents may manually unlock accounts after identity verification.

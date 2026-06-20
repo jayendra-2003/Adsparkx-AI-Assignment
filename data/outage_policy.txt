@@ -1,0 +1,10 @@
+Service Outage Policy
+
+In the event of a service outage:
+
+1. The engineering team investigates immediately.
+2. Status updates are published every 30 minutes.
+3. Critical incidents receive highest priority.
+4. Customers are notified through the status page.
+
+Resolution timelines depend on incident severity.

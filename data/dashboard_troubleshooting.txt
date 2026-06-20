@@ -1,0 +1,11 @@
+Dashboard Troubleshooting
+
+If the dashboard does not load:
+
+1. Refresh the page.
+2. Clear browser cache.
+3. Disable browser extensions.
+4. Try another browser.
+5. Verify internet connectivity.
+
+Contact support if the issue persists.

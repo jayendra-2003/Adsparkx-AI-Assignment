@@ -1,0 +1,14 @@
+Performance Issue Resolution
+
+Common causes of slow performance:
+
+- High server load
+- Large data requests
+- Network latency
+- Browser resource limitations
+
+Recommended actions:
+1. Refresh the application.
+2. Reduce data filters.
+3. Check internet connection.
+4. Contact support if delays continue.

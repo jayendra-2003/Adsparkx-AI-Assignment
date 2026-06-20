@@ -1,0 +1,14 @@
+Login Troubleshooting Guide
+
+Common login problems:
+
+1. Incorrect username or password.
+2. Expired password.
+3. Browser cache issues.
+4. Account lock due to multiple failed login attempts.
+
+Recommended steps:
+- Verify credentials.
+- Clear browser cache and cookies.
+- Reset password if necessary.
+- Wait 15 minutes after account lock.

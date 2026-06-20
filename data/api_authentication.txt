@@ -1,0 +1,14 @@
+API Authentication Guide
+
+The platform uses token-based authentication.
+
+Common causes of authentication failures:
+- Expired access token
+- Invalid API key
+- Missing authorization header
+
+Troubleshooting:
+1. Verify API credentials.
+2. Regenerate API keys if necessary.
+3. Check request headers.
+4. Review authentication logs.

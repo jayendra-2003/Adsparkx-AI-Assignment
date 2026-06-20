@@ -1,0 +1,11 @@
+Security Best Practices
+
+Users should:
+
+- Use strong passwords.
+- Enable multi-factor authentication.
+- Never share API keys.
+- Review account activity regularly.
+- Report suspicious activity immediately.
+
+Security incidents should be escalated to the security team.

@@ -1,0 +1,10 @@
+Billing Frequently Asked Questions
+
+Q: When will I be charged?
+A: Charges occur at the beginning of each billing cycle.
+
+Q: Can I request a refund?
+A: Refunds are evaluated according to company refund policies.
+
+Q: How can I update payment information?
+A: Navigate to Account Settings > Billing > Payment Methods.
